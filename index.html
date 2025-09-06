@@ -1,0 +1,50 @@
+meu-projeto/
+├── index.html<button id="meuBotao">Clique em mim</button><!DOCTYPE html>
+<html lang="pt-br">
+<head><link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Primeira Página Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body><script src="js/script.js"></script>
+
+    <h1>Bem-vindo!</h1>
+    <p>Esta é a sua primeira página HTML.</p>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+├── css/
+│   └── style.cssbody {
+  background-color: pink; /* Muda a cor de fundo para rosa */
+  color: red; /* Muda a cor de todo o texto da página para vermelho */
+}p{
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+} h1 {
+    color: #007bff; /* Um tom de azul */
+} body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #333;
+}
+
+p {
+    color: #666;
+}
+├── js/
+│   └── script.jsconst botao = document.getElementById('meuBotao');
+
+botao.addEventListener('click', () => {
+    alert("Você clicou no botão!");
+});document.addEventListener('DOMContentLoaded', (event) => {
+    console.log('A página foi carregada com sucesso!');
+});
+└── imagens/
+    └── logo.png
